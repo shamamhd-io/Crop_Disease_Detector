@@ -1,0 +1,7 @@
+{
+    "model": "plantdoc_finetuned_int8",
+    "images": 137,
+    "top1_accuracy": 0.072992700729927,
+    "top3_accuracy": 0.2846715328467153,
+    "correct": 10
+}

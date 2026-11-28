@@ -1,0 +1,5 @@
+PLANTDOC EXTERNAL EVALUATION
+Images evaluated: 137
+Classes evaluated: 16
+Top-1 accuracy: 9.49%
+Top-3 accuracy: 29.93%

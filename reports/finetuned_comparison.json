@@ -1,0 +1,14 @@
+{
+    "Baseline": {
+        "accuracy": 0.16058394160583941,
+        "top3_accuracy": 0.45255474452554745,
+        "correct": 22,
+        "total": 137
+    },
+    "Fine-tuned": {
+        "accuracy": 0.1678832116788321,
+        "top3_accuracy": 0.46715328467153283,
+        "correct": 23,
+        "total": 137
+    }
+}

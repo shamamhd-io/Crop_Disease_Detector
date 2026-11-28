@@ -1,0 +1,10 @@
+{
+    "model": "MobileNetV3Small PlantDoc fine-tuned",
+    "training_images": 6953,
+    "validation_images": 1374,
+    "plantdoc_training_images": 1281,
+    "plantdoc_validation_images": 234,
+    "validation_loss": 0.9706728458404541,
+    "validation_accuracy": 0.8071324825286865,
+    "epochs_completed": 5
+}

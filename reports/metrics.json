@@ -1,0 +1,8 @@
+{
+    "accuracy": 0.9223828376760888,
+    "macro_precision": 0.8963179428361766,
+    "macro_recall": 0.9263472197355744,
+    "macro_f1": 0.9049681468356393,
+    "number_of_classes": 38,
+    "validation_images": 10861
+}

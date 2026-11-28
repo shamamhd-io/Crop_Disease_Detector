@@ -1,0 +1,105 @@
+{
+    "dataset": "PlantDoc",
+    "evaluated_images": 137,
+    "evaluated_classes": 16,
+    "top1_accuracy": 0.0948905109489051,
+    "top3_accuracy": 0.29927007299270075,
+    "class_results": {
+        "Apple Scab Leaf": {
+            "total": 10,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.3
+        },
+        "Apple rust leaf": {
+            "total": 10,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.0
+        },
+        "Corn Gray leaf spot": {
+            "total": 4,
+            "correct": 3,
+            "accuracy": 0.75,
+            "top3_accuracy": 0.75
+        },
+        "Corn leaf blight": {
+            "total": 12,
+            "correct": 4,
+            "accuracy": 0.3333333333333333,
+            "top3_accuracy": 1.0
+        },
+        "Corn rust leaf": {
+            "total": 10,
+            "correct": 2,
+            "accuracy": 0.2,
+            "top3_accuracy": 0.7
+        },
+        "Potato leaf early blight": {
+            "total": 8,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.25
+        },
+        "Potato leaf late blight": {
+            "total": 8,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.125
+        },
+        "Squash Powdery mildew leaf": {
+            "total": 6,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.16666666666666666
+        },
+        "Tomato Early blight leaf": {
+            "total": 9,
+            "correct": 1,
+            "accuracy": 0.1111111111111111,
+            "top3_accuracy": 0.4444444444444444
+        },
+        "Tomato Septoria leaf spot": {
+            "total": 11,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.09090909090909091
+        },
+        "Tomato leaf bacterial spot": {
+            "total": 9,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.0
+        },
+        "Tomato leaf late blight": {
+            "total": 10,
+            "correct": 3,
+            "accuracy": 0.3,
+            "top3_accuracy": 0.6
+        },
+        "Tomato leaf mosaic virus": {
+            "total": 10,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.0
+        },
+        "Tomato leaf yellow virus": {
+            "total": 6,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.0
+        },
+        "Tomato mold leaf": {
+            "total": 6,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.16666666666666666
+        },
+        "grape leaf black rot": {
+            "total": 8,
+            "correct": 0,
+            "accuracy": 0.0,
+            "top3_accuracy": 0.0
+        }
+    }
+}

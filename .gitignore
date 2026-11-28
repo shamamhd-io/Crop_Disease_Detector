@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+data/
+
+models/*
+!models/plant_disease_int8.tflite
+
+*.log
+.env
